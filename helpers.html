@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Helpers | Student Skills and Services</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Header and menu: the same on every page -->
+  <header>
+    <p class="site-title">Student Skills and Services</p>
+    <nav aria-label="Main navigation">
+      <a class="menu-link" href="index.html">Home</a>
+      <a class="menu-link current" href="helpers.html">Student Helpers</a>
+      <a class="menu-link" href="request.html">Request Help</a>
+      <a class="menu-link" href="calculator.html">Calculator</a>
+      <a class="menu-link" href="study-plan.html">Study Plan</a>
+      <a class="menu-link" href="resources.html">Resources</a>
+      <a class="menu-link" href="benefits.html">Benefits</a>
+      <a class="menu-link" href="cv.html">CV Guide</a>
+    </nav>
+  </header>
+
+  <!-- Main content of this page -->
+  <main>
+    <section class="page-header card">
+      <p class="eyebrow">Peer-to-peer learning</p>
+      <h1>Student Helpers</h1>
+      <p class="lead">Browse student helpers by course or skill, check their profiles, and send a session request.</p>
+    </section>
+
+    <section class="card" aria-labelledby="search-title">
+      <h2 id="search-title">Find a helper</h2>
+      <div class="filters-grid">
+        <div class="field">
+          <label for="search">Search by helper, course, or skill</label>
+          <input id="search" type="search" placeholder="e.g. Lina, HTML, English">
+        </div>
+        <div class="field">
+          <label for="category">Service type</label>
+          <select id="category">
+            <option value="all">All service types</option>
+            <option value="tutoring">Course tutoring</option>
+            <option value="language">Language practice</option>
+            <option value="creative">Creative skills</option>
+            <option value="career">Career support</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="availability">Availability</label>
+          <select id="availability">
+            <option value="all">Any time</option>
+            <option value="weekdays">Weekdays</option>
+            <option value="evenings">Evenings</option>
+            <option value="weekends">Weekends</option>
+          </select>
+        </div>
+      </div>
+      <div class="actions-row">
+        <button class="button" id="reset" type="button">Reset filters</button>
+      </div>
+      <p id="result-count" class="status-bar" aria-live="polite">Showing 5 helpers</p>
+    </section>
+
+    <section id="helper-list" class="grid-cards" aria-label="Available student helpers">
+      <article class="helper-card half" data-name="lina web development html css responsive design" data-category="tutoring" data-availability="weekends">
+        <img src="images/student.svg" alt="Student helper avatar">
+        <div><h2>Lina <span class="sample-tag">Sample profile</span></h2><span class="badge">Course tutoring</span></div>
+        <p><strong>Course:</strong> Web Design &amp; Development</p>
+        <p><strong>Topics:</strong> HTML structure, CSS styling, responsive layouts</p>
+        <p><strong>Availability:</strong> Weekends</p>
+        <a class="button" href="helper-details.html?helper=lina">View Profile</a>
+      </article>
+
+      <article class="helper-card half" data-name="omar english conversation speaking listening" data-category="language" data-availability="evenings">
+        <img src="images/student.svg" alt="Student helper avatar">
+        <div><h2>Omar <span class="sample-tag">Sample profile</span></h2><span class="badge">Language practice</span></div>
+        <p><strong>Course:</strong> English Communication</p>
+        <p><strong>Topics:</strong> Conversation, pronunciation, listening practice</p>
+        <p><strong>Availability:</strong> Evenings</p>
+        <a class="button" href="helper-details.html?helper=omar">View Profile</a>
+      </article>
+
+      <article class="helper-card half" data-name="sara mathematics calculus algebra problem solving" data-category="tutoring" data-availability="weekdays">
+        <img src="images/student.svg" alt="Student helper avatar">
+        <div><h2>Sara <span class="sample-tag">Sample profile</span></h2><span class="badge">Course tutoring</span></div>
+        <p><strong>Course:</strong> Mathematics I</p>
+        <p><strong>Topics:</strong> Algebra, calculus basics, practice problems</p>
+        <p><strong>Availability:</strong> Weekdays</p>
+        <a class="button" href="helper-details.html?helper=sara">View Profile</a>
+      </article>
+
+      <article class="helper-card half" data-name="yazan photography camera lighting composition" data-category="creative" data-availability="weekends">
+        <img src="images/student.svg" alt="Student helper avatar">
+        <div><h2>Yazan <span class="sample-tag">Sample profile</span></h2><span class="badge">Creative skills</span></div>
+        <p><strong>Course:</strong> Photography Basics (workshop)</p>
+        <p><strong>Topics:</strong> Camera settings, lighting, composition</p>
+        <p><strong>Availability:</strong> Weekends</p>
+        <a class="button" href="helper-details.html?helper=yazan">View Profile</a>
+      </article>
+
+      <article class="helper-card half" data-name="rana cv career resume professional writing" data-category="career" data-availability="evenings">
+        <img src="images/student.svg" alt="Student helper avatar">
+        <div><h2>Rana <span class="sample-tag">Sample profile</span></h2><span class="badge">Career support</span></div>
+        <p><strong>Course:</strong> Career Preparation</p>
+        <p><strong>Topics:</strong> CV structure, skills section, professional writing</p>
+        <p><strong>Availability:</strong> Evenings</p>
+        <a class="button" href="helper-details.html?helper=rana">View Profile</a>
+      </article>
+    </section>
+    <p id="no-results" class="card empty-state" hidden>No helpers match your search. Try changing the course, service type, or availability filter.</p>
+  
+  </main>
+
+  <!-- Footer: the same on every page -->
+  <footer>Course prototype (BIT381). All students, resources and data are fictional or linked only; nothing is sent to a server.</footer>
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Helper Details and Request | Student Skills and Services</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Header and menu: the same on every page -->
+  <header>
+    <p class="site-title">Student Skills and Services</p>
+    <nav aria-label="Main navigation">
+      <a class="menu-link" href="index.html">Home</a>
+      <a class="menu-link current" href="helpers.html">Student Helpers</a>
+      <a class="menu-link" href="request.html">Request Help</a>
+      <a class="menu-link" href="calculator.html">Calculator</a>
+      <a class="menu-link" href="study-plan.html">Study Plan</a>
+      <a class="menu-link" href="resources.html">Resources</a>
+      <a class="menu-link" href="benefits.html">Benefits</a>
+      <a class="menu-link" href="cv.html">CV Guide</a>
+    </nav>
+  </header>
+
+  <!-- Main content of this page -->
+  <main>
+    <p class="back-link"><a href="helpers.html">&larr; Back to Student Helpers</a></p>
+    <section class="page-header card">
+      <p class="eyebrow">Helper profile</p>
+      <h1 id="helper-name">Lina</h1>
+      <p class="lead" id="helper-intro">Peer support for Web Design &amp; Development.</p>
+    </section>
+
+    <div class="profile-layout">
+      <article class="card profile-card">
+        <img src="images/student.svg" alt="Student helper avatar">
+        <h2>Profile information</h2>
+        <p><strong>Service type:</strong> <span id="helper-type">Course tutoring</span></p>
+        <p><strong>Course / subject:</strong> <span id="helper-course">Web Design &amp; Development</span></p>
+        <p><strong>Topics covered:</strong> <span id="helper-topics">HTML, CSS and responsive layouts</span></p>
+        <p><strong>About:</strong> <span id="helper-about">I can explain course topics and help you practise skills step by step.</span></p>
+        <p><strong>Availability:</strong> <span id="helper-availability">Weekends</span></p>
+        <p><strong>Session format:</strong> <span id="helper-format">Online or campus meeting (sample)</span></p>
+        <p><strong>Language:</strong> <span id="helper-language">English / Arabic</span></p>
+      </article>
+
+      <section class="card request-card" id="request">
+        <h2>Request a session</h2>
+        <p>Enter your preferred session details. This prototype validates the form locally and does not send a real booking.</p>
+        <form id="request-form">
+          <div class="field">
+            <label for="student-name">Your name <span aria-hidden="true">*</span></label>
+            <input id="student-name" name="studentName" type="text" autocomplete="name" required minlength="2">
+          </div>
+          <div class="field">
+            <label for="email">Email address <span aria-hidden="true">*</span></label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="date">Preferred date <span aria-hidden="true">*</span></label>
+            <input id="date" name="date" type="date" required>
+          </div>
+          <div class="field">
+            <label for="time">Preferred time <span aria-hidden="true">*</span></label>
+            <select id="time" name="time" required>
+              <option value="">Choose a time</option>
+              <option>10:00 AM</option><option>1:00 PM</option><option>3:00 PM</option>
+              <option>5:00 PM</option><option>7:00 PM</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="duration">Session duration</label>
+            <select id="duration" name="duration">
+              <option value="1">1 hour</option><option value="2">2 hours</option><option value="3">3 hours</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="details">What course topic or skill do you need help with? <span aria-hidden="true">*</span></label>
+            <textarea id="details" name="details" rows="4" required minlength="5" placeholder="Describe the topic or goal for your session"></textarea>
+          </div>
+          <button class="button" type="submit">Validate request</button>
+        </form>
+        <p id="confirmation" class="alert" role="status" aria-live="polite" tabindex="-1"></p>
+      </section>
+    </div>
+  
+  </main>
+
+  <!-- Footer: the same on every page -->
+  <footer>Course prototype (BIT381). All students, resources and data are fictional or linked only; nothing is sent to a server.</footer>
+</body>
+</html>

@@ -1,0 +1,341 @@
+/* ==========================================================
+   Student Skills and Services - ONE external stylesheet
+   Linked from every page with <link rel="stylesheet" href="style.css">
+   ========================================================== */
+
+/* ---------- Page: colors, fonts and sizes ---------- */
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family: Verdana, Arial, sans-serif;
+  font-size: 16px;
+  background-color: #f5f8f7;
+  color: #1c2b27;
+  margin: 0px;
+}
+
+/* ---------- Header and menu ---------- */
+header {
+  background-color: #0f4c3a;
+  padding: 12px;
+}
+.site-title {
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  margin: 0px 0px 8px 0px;
+}
+.menu-link {
+  color: white;
+  text-decoration: none;
+  padding: 8px 10px;
+  border-bottom: 3px solid #0f4c3a;
+}
+.current {
+  border-bottom: 3px solid #f2b63d;
+  font-weight: bold;
+}
+
+/* ---------- Main content ---------- */
+main {
+  max-width: 860px;
+  margin: auto;
+  padding: 20px;
+}
+h1, h2, h3 {
+  color: #0f4c3a;
+}
+a {
+  color: #0b5d9c;
+}
+a:focus {
+  outline: 3px solid #f2b63d;
+}
+
+/* Home page box: background image repeated as a pattern */
+.hero {
+  background-color: #e9f3ee;
+  background-image: url("images/pattern.svg");
+  background-repeat: repeat;
+  border: 1px solid #9fb8af;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+/* ---------- Buttons (links and form buttons) ---------- */
+.button {
+  display: inline-block;
+  background-color: #f2b63d;
+  color: #1c2b27;
+  font-family: Verdana, Arial, sans-serif;
+  font-weight: bold;
+  font-size: 16px;
+  padding: 10px 18px;
+  border: 1px solid #b98512;
+  text-decoration: none;
+  cursor: pointer;
+}
+.button:hover {
+  background-color: #ffd16a;
+}
+.secondary {
+  background-color: white;
+  margin-left: 6px;
+}
+form .button {
+  margin-top: 12px;
+}
+
+/* ---------- Cards ---------- */
+.card {
+  background-color: white;
+  border: 1px solid #9fb8af;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+.card img {
+  width: 64px;
+  height: 64px;
+}
+
+/* ---------- Forms ---------- */
+label {
+  font-weight: bold;
+}
+input, select, textarea {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  padding: 8px;
+  margin-top: 4px;
+  border: 1px solid #6b837b;
+  background-color: white;
+  color: #1c2b27;
+  font-family: Verdana, Arial, sans-serif;
+  font-size: 16px;
+}
+input:focus, select:focus, textarea:focus {
+  outline: 3px solid #f2b63d;
+}
+input[aria-invalid="true"], select[aria-invalid="true"], textarea[aria-invalid="true"] {
+  border: 2px solid #a50e24;
+}
+.field-error {
+  display: block;
+  color: #a50e24;
+  font-size: 14px;
+}
+.hint {
+  display: block;
+  font-size: 13px;
+  color: #44574f;
+}
+.error-summary {
+  border: 2px solid #a50e24;
+  background-color: #fff3f4;
+  color: #a50e24;
+  padding: 10px;
+  margin-bottom: 14px;
+}
+.confirmation {
+  border: 2px solid #0f4c3a;
+}
+
+/* ---------- Tables ---------- */
+.table-wrap {
+  overflow-x: auto;
+  margin-bottom: 16px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  border: 1px solid #9fb8af;
+}
+th, td {
+  border: 1px solid #9fb8af;
+  padding: 8px;
+  text-align: left;
+}
+th {
+  background-color: #e4efe9;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  padding: 16px;
+  font-size: 14px;
+  text-align: center;
+}
+
+/* The hidden attribute must always win (filters and messages) */
+[hidden] {
+  display: none !important;
+}
+
+/* ---------- Helpers, benefits and profile pages ---------- */
+.eyebrow {
+  color: #0f4c3a;
+  text-transform: uppercase;
+  font-size: 13px;
+  font-weight: bold;
+  margin: 0px 0px 4px 0px;
+}
+.lead {
+  color: #44574f;
+}
+.helper-card {
+  background-color: white;
+  border: 1px solid #9fb8af;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+/* Two cards side by side on wide screens (width in percent) */
+.half {
+  display: inline-block;
+  vertical-align: top;
+  width: 47.5%;
+  margin-right: 1%;
+}
+.helper-card img, .profile-card img {
+  width: 68px;
+  height: 68px;
+  padding: 6px;
+  border-radius: 50%;
+  background-color: #eef4f2;
+  border: 1px solid #9fb8af;
+}
+.helper-card h2 {
+  margin: 0px 0px 4px 0px;
+}
+.helper-card p {
+  margin: 4px 0px;
+}
+.sample-tag {
+  font-size: 12px;
+  font-weight: normal;
+  color: #44574f;
+}
+.badge {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: bold;
+  background-color: #eef4f2;
+  color: #0f4c3a;
+}
+.filters-grid .field {
+  display: inline-block;
+  vertical-align: top;
+  width: 31%;
+  margin-right: 1%;
+}
+.field {
+  margin-bottom: 14px;
+}
+.status-bar {
+  font-weight: bold;
+  color: #0f4c3a;
+}
+.empty-state {
+  background-color: #fff9e8;
+  border: 1px solid #d5a54a;
+}
+.alert {
+  padding: 12px;
+  border: 1px solid #86efac;
+  background-color: #f0fdf4;
+  color: #166534;
+}
+.alert:empty {
+  display: none;
+}
+.alert-error {
+  border: 1px solid #fca5a5;
+  background-color: #fef2f2;
+  color: #a50e24;
+}
+.alert-success {
+  border: 1px solid #86efac;
+  background-color: #f0fdf4;
+  color: #166534;
+}
+.back-link a {
+  color: #0f4c3a;
+}
+
+/* ---------- Calculator, study plan and CV checklist pages ---------- */
+.message {
+  font-weight: bold;
+  margin-bottom: 0px;
+}
+.error {
+  color: #a50e24;
+}
+.success {
+  color: #166534;
+}
+.muted, .note {
+  color: #44574f;
+}
+.tips li {
+  margin: 8px 0px;
+}
+input[type="checkbox"] {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  max-width: none;
+  margin: 2px 10px 0px 0px;
+  vertical-align: top;
+}
+.check-item {
+  display: block;
+  font-weight: normal;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #9fb8af;
+}
+.progress-track {
+  height: 12px;
+  background-color: #e3ebef;
+  border-radius: 20px;
+  overflow: hidden;
+  margin-bottom: 16px;
+}
+.progress-fill {
+  height: 100%;
+  width: 0px;
+  background-color: #2b8a62;
+}
+#cv-count {
+  font-weight: bold;
+  color: #0f4c3a;
+}
+
+/* ---------- Small screens (phones): one menu link per line ---------- */
+@media (max-width: 600px) {
+  .menu-link {
+    display: block;
+    padding: 12px 10px;
+  }
+  main {
+    padding: 12px;
+  }
+  .secondary {
+    margin-left: 0px;
+    margin-top: 8px;
+  }
+  .half, .filters-grid .field {
+    display: block;
+    width: 100%;
+    margin-right: 0px;
+  }
+  .button {
+    display: block;
+    text-align: center;
+    margin-bottom: 8px;
+  }
+}

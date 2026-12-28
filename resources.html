@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resources | Student Skills and Services</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="resources.js" defer></script>
+</head>
+<body>
+  <!-- Header and menu: the same on every page -->
+  <header>
+    <p class="site-title">Student Skills and Services</p>
+    <nav aria-label="Main navigation">
+      <a class="menu-link" href="index.html">Home</a>
+      <a class="menu-link" href="helpers.html">Student Helpers</a>
+      <a class="menu-link" href="request.html">Request Help</a>
+      <a class="menu-link" href="calculator.html">Calculator</a>
+      <a class="menu-link" href="study-plan.html">Study Plan</a>
+      <a class="menu-link current" href="resources.html">Resources</a>
+      <a class="menu-link" href="benefits.html">Benefits</a>
+      <a class="menu-link" href="cv.html">CV Guide</a>
+    </nav>
+  </header>
+
+  <!-- Main content of this page -->
+  <main>
+    <h1>Learning resources</h1>
+    <p>External links to help with your courses. They are <small>linked only; no content is copied</small>.</p>
+
+    <section class="card" aria-labelledby="filter-title">
+      <h2 id="filter-title">Filter resources</h2>
+      <div class="filters">
+        <div>
+          <label for="res-search">Search by name</label>
+          <input id="res-search" type="search" placeholder="Example: Java, calculus">
+        </div>
+        <div>
+          <label for="res-course">Course</label>
+          <select id="res-course">
+            <option value="all">All courses</option>
+          <option>Web Development</option>
+          <option>Java</option>
+          <option>Python</option>
+          <option>Calculus</option>
+          <option>English</option>
+          <option>CV and career</option>
+          </select>
+        </div>
+        <div>
+          <label for="res-type">Type</label>
+          <select id="res-type">
+            <option value="all">All types</option>
+          <option>Website</option>
+          <option>Videos</option>
+          <option>Documentation</option>
+          <option>Book</option>
+          <option>Course</option>
+          </select>
+        </div>
+        <div>
+          <label for="res-price">Price</label>
+          <select id="res-price">
+            <option value="all">Free and paid</option>
+            <option>Free</option>
+            <option>Paid</option>
+          </select>
+        </div>
+      </div>
+      <p><button class="button" id="res-reset" type="button">Reset filters</button></p>
+      <p id="res-count" aria-live="polite">Showing 12 of 12 resources</p>
+    </section>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th scope="col">Resource</th><th scope="col">Course</th><th scope="col">Type</th><th scope="col">Price</th><th scope="col">Link</th></tr>
+        </thead>
+        <tbody id="res-body">
+          <!-- Rows are created by resources.js from the RESOURCES array -->
+        </tbody>
+      </table>
+    </div>
+    <noscript><p class="card">JavaScript is needed to show the resources table. Please enable it.</p></noscript>
+    <p id="res-none" class="card" hidden>No resources match your filters. Please change or reset them.</p>
+  
+  </main>
+
+  <!-- Footer: the same on every page -->
+  <footer>Course prototype (BIT381). All students, resources and data are fictional or linked only; nothing is sent to a server.</footer>
+</body>
+</html>

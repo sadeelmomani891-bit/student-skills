@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Study Calculator | Student Skills and Services</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="tools.js" defer></script>
+</head>
+<body>
+  <!-- Header and menu: the same on every page -->
+  <header>
+    <p class="site-title">Student Skills and Services</p>
+    <nav aria-label="Main navigation">
+      <a class="menu-link" href="index.html">Home</a>
+      <a class="menu-link" href="helpers.html">Student Helpers</a>
+      <a class="menu-link" href="request.html">Request Help</a>
+      <a class="menu-link current" href="calculator.html">Calculator</a>
+      <a class="menu-link" href="study-plan.html">Study Plan</a>
+      <a class="menu-link" href="resources.html">Resources</a>
+      <a class="menu-link" href="benefits.html">Benefits</a>
+      <a class="menu-link" href="cv.html">CV Guide</a>
+    </nav>
+  </header>
+
+  <!-- Main content of this page -->
+  <main>
+    <section class="intro">
+      <p class="eyebrow">Student tools</p>
+      <h1>Study Calculator</h1>
+      <p>Estimate the credit hours per semester and plan your weekly study time.</p>
+    </section>
+
+    <div>
+      <section class="card half">
+        <h2>Credit-hours calculator</h2>
+        <p class="muted">Calculate the average number of credit hours needed each semester.</p>
+        <form id="credit-form" novalidate>
+          <label for="remaining-hours">Remaining credit hours</label>
+          <input id="remaining-hours" name="remaining-hours" type="number" min="1" step="1" placeholder="e.g. 72" required>
+          <label for="semesters">Number of semesters</label>
+          <input id="semesters" name="semesters" type="number" min="1" step="1" placeholder="e.g. 4" required>
+          <button class="button" type="submit">Calculate credit hours</button>
+          <p id="credit-error" class="message error" role="alert" aria-live="polite"></p>
+          <p id="credit-result" class="message success" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="card half">
+        <h2>Weekly study-hours calculator</h2>
+        <p class="muted">Estimate your total study hours for one week.</p>
+        <form id="study-form" novalidate>
+          <label for="study-days">Study days per week</label>
+          <input id="study-days" name="study-days" type="number" min="1" max="7" step="1" placeholder="e.g. 5" required>
+          <label for="daily-hours">Study hours per day</label>
+          <input id="daily-hours" name="daily-hours" type="number" min="0.5" max="24" step="0.5" placeholder="e.g. 2" required>
+          <button class="button" type="submit">Calculate weekly hours</button>
+          <p id="study-error" class="message error" role="alert" aria-live="polite"></p>
+          <p id="study-result" class="message success" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </div>
+    <p class="note">These results are estimates. Always check your degree plan and academic advisor's guidance.</p>
+  
+  </main>
+
+  <!-- Footer: the same on every page -->
+  <footer>Course prototype (BIT381). All students, resources and data are fictional or linked only; nothing is sent to a server.</footer>
+</body>
+</html>

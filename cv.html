@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CV Checklist | Student Skills and Services</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="tools.js" defer></script>
+  <!-- Internal CSS: a rule used only on this page -->
+  <style>
+    .cv-note {
+      background-color: #fff6dd;
+      border: 2px solid #f2b63d;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header and menu: the same on every page -->
+  <header>
+    <p class="site-title">Student Skills and Services</p>
+    <nav aria-label="Main navigation">
+      <a class="menu-link" href="index.html">Home</a>
+      <a class="menu-link" href="helpers.html">Student Helpers</a>
+      <a class="menu-link" href="request.html">Request Help</a>
+      <a class="menu-link" href="calculator.html">Calculator</a>
+      <a class="menu-link" href="study-plan.html">Study Plan</a>
+      <a class="menu-link" href="resources.html">Resources</a>
+      <a class="menu-link" href="benefits.html">Benefits</a>
+      <a class="menu-link current" href="cv.html">CV Guide</a>
+    </nav>
+  </header>
+
+  <!-- Main content of this page -->
+  <main>
+    <section class="intro">
+      <p class="eyebrow">Career preparation</p>
+      <h1>CV Checklist</h1>
+      <p>Check each item when it is ready. Your progress will update automatically.</p>
+    </section>
+    <section class="card">
+      <div class="progress-heading">
+        <h2>Before you submit your CV</h2>
+        <p id="cv-count" aria-live="polite">0 of 8 completed</p>
+      </div>
+      <div class="progress-track" role="progressbar" aria-label="CV checklist progress" aria-valuemin="0" aria-valuemax="8" aria-valuenow="0" id="cv-progress">
+        <div id="cv-progress-fill" class="progress-fill"></div>
+      </div>
+      <div id="cv-checklist" class="checklist">
+        <label class="check-item"><input type="checkbox"> My name and contact details are accurate.</label>
+        <label class="check-item"><input type="checkbox"> My CV has a clear professional summary or objective.</label>
+        <label class="check-item"><input type="checkbox"> My education details are correct and up to date.</label>
+        <label class="check-item"><input type="checkbox"> My work or volunteering experience is included.</label>
+        <label class="check-item"><input type="checkbox"> I listed relevant skills for the opportunity.</label>
+        <label class="check-item"><input type="checkbox"> I checked spelling, grammar, and formatting.</label>
+        <label class="check-item"><input type="checkbox"> The layout is clear and easy to read.</label>
+        <label class="check-item"><input type="checkbox"> My CV is saved in the requested file format.</label>
+      </div>
+      <p id="cv-complete" class="message success" role="status" aria-live="polite"></p>
+      <button type="button" class="button secondary" id="reset-cv">Reset checklist</button>
+          <p class="cv-note">Tip: keep your CV to <strong>one page</strong> and avoid <del>long paragraphs</del>; <ins>short bullet points</ins> are easier to read.</p>
+    </section>
+  
+  </main>
+
+  <!-- Footer: the same on every page -->
+  <footer>Course prototype (BIT381). All students, resources and data are fictional or linked only; nothing is sent to a server.</footer>
+</body>
+</html>

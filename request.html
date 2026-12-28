@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Request Help | Student Skills and Services</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="request.js" defer></script>
+</head>
+<body>
+  <!-- Header and menu: the same on every page -->
+  <header>
+    <p class="site-title">Student Skills and Services</p>
+    <nav aria-label="Main navigation">
+      <a class="menu-link" href="index.html">Home</a>
+      <a class="menu-link" href="helpers.html">Student Helpers</a>
+      <a class="menu-link current" href="request.html">Request Help</a>
+      <a class="menu-link" href="calculator.html">Calculator</a>
+      <a class="menu-link" href="study-plan.html">Study Plan</a>
+      <a class="menu-link" href="resources.html">Resources</a>
+      <a class="menu-link" href="benefits.html">Benefits</a>
+      <a class="menu-link" href="cv.html">CV Guide</a>
+    </nav>
+  </header>
+
+  <!-- Main content of this page -->
+  <main>
+    <h1>Request help</h1>
+    <p>Describe what you need and your course. Use made-up details only: nothing is sent or saved in this prototype.</p>
+    <p>Already know who you want? <a href="helpers.html">Browse the helpers</a> and use the session form on their profile instead.</p>
+
+    <section class="card">
+      <h2>General help request</h2>
+      <div id="form-summary" class="error-summary" role="alert" tabindex="-1" hidden></div>
+      <form id="help-form" novalidate>
+        <p>
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" autocomplete="off" aria-describedby="name-error" required>
+          <span class="field-error" id="name-error"></span>
+        </p>
+        <p>
+          <label for="email">Email address (example: student@example.com)</label>
+          <input id="email" name="email" type="email" autocomplete="off" aria-describedby="email-error" required>
+          <span class="field-error" id="email-error"></span>
+        </p>
+        <p>
+          <label for="course">Course</label>
+          <select id="course" name="course" aria-describedby="course-error" required>
+            <option value="">Choose a course</option>
+            <option>Java</option>
+            <option>Python</option>
+            <option>Calculus</option>
+            <option>Web Development</option>
+            <option>English</option>
+            <option>CV and career</option>
+          </select>
+          <span class="field-error" id="course-error"></span>
+        </p>
+        <p>
+          <label for="date">Preferred date</label>
+          <input id="date" name="date" type="date" aria-describedby="date-error" required>
+          <span class="field-error" id="date-error"></span>
+        </p>
+        <p>
+          <label for="details">What do you need help with? (10 to 500 characters)</label>
+          <textarea id="details" name="details" rows="4" maxlength="600" aria-describedby="details-error details-count" required></textarea>
+          <span class="hint" id="details-count">0 / 500 characters</span>
+          <span class="field-error" id="details-error"></span>
+        </p>
+        <p>
+          <button class="button" type="submit">Send request</button>
+          <button class="button secondary" type="reset" id="clear-form">Clear form</button>
+        </p>
+      </form>
+    </section>
+
+    <section class="card confirmation" id="confirmation" role="status" aria-live="polite" tabindex="-1" hidden>
+      <h2>Request recorded (simulation)</h2>
+      <p>Reference: <strong id="conf-ref"></strong></p>
+      <ul>
+        <li>Name: <span id="conf-name"></span></li>
+        <li>Course: <span id="conf-course"></span></li>
+        <li>Preferred date: <span id="conf-date"></span></li>
+        <li>Details: <span id="conf-details"></span></li>
+      </ul>
+      <p>This is a demonstration only. No data was sent, saved or shared.</p>
+      <p><a class="button" href="helpers.html">Browse helpers</a></p>
+    </section>
+  
+  </main>
+
+  <!-- Footer: the same on every page -->
+  <footer>Course prototype (BIT381). All students, resources and data are fictional or linked only; nothing is sent to a server.</footer>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Benefits | Student Skills and Services</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Header and menu: the same on every page -->
+  <header>
+    <p class="site-title">Student Skills and Services</p>
+    <nav aria-label="Main navigation">
+      <a class="menu-link" href="index.html">Home</a>
+      <a class="menu-link" href="helpers.html">Student Helpers</a>
+      <a class="menu-link" href="request.html">Request Help</a>
+      <a class="menu-link" href="calculator.html">Calculator</a>
+      <a class="menu-link" href="study-plan.html">Study Plan</a>
+      <a class="menu-link" href="resources.html">Resources</a>
+      <a class="menu-link current" href="benefits.html">Benefits</a>
+      <a class="menu-link" href="cv.html">CV Guide</a>
+    </nav>
+  </header>
+
+  <!-- Main content of this page -->
+  <main>
+    <section class="page-header card">
+      <p class="eyebrow">Student community</p>
+      <h1>Benefits of Student Skills &amp; Services</h1>
+      <p class="lead">Students can learn from one another, practise useful skills, and get support with coursework and career preparation.</p>
+    </section>
+
+    <section class="card" aria-labelledby="benefit-filter-title">
+      <h2 id="benefit-filter-title">Explore benefits by type</h2>
+      <div class="field">
+        <label for="benefit-type">Benefit category</label>
+        <select id="benefit-type">
+          <option value="all">All benefits</option>
+          <option value="learning">Learning and course support</option>
+          <option value="language">Communication and language</option>
+          <option value="creative">Creative skills</option>
+          <option value="career">Career preparation</option>
+        </select>
+      </div>
+      <p id="benefit-count" class="status-bar" aria-live="polite">Showing 4 benefits</p>
+    </section>
+
+    <section id="benefit-list" class="grid-cards" aria-label="Student service benefits">
+      <article class="benefit-card card half" data-type="learning">
+        <h2>Learn with a peer</h2>
+        <p>Get course-focused explanations, practise problems, and discuss topics with another student.</p>
+        <span class="badge">Learning and course support</span>
+      </article>
+      <article class="benefit-card card half" data-type="language">
+        <h2>Build communication confidence</h2>
+        <p>Practise speaking, listening, and conversation in a supportive student environment.</p>
+        <span class="badge">Communication and language</span>
+      </article>
+      <article class="benefit-card card half" data-type="creative">
+        <h2>Develop creative skills</h2>
+        <p>Learn design and photography basics and receive feedback on practice work or projects.</p>
+        <span class="badge">Creative skills</span>
+      </article>
+      <article class="benefit-card card half" data-type="career">
+        <h2>Prepare for future opportunities</h2>
+        <p>Get peer feedback on CV structure, writing, and how to present skills and experience.</p>
+        <span class="badge">Career preparation</span>
+      </article>
+    </section>
+    <p id="benefit-empty" class="card empty-state" hidden>No benefits are listed for this category.</p>
+
+    <section class="card">
+      <h2>How it works</h2>
+      <ol>
+        <li>Browse helpers and search by course, skill, or name.</li>
+        <li>Filter by service type and availability.</li>
+        <li>Open a helper profile and review the course topics offered.</li>
+        <li>Fill in the session request form and validate your details.</li>
+      </ol>
+      <a href="helpers.html" class="button">Find a Student Helper</a>
+    </section>
+  
+  </main>
+
+  <!-- Footer: the same on every page -->
+  <footer>Course prototype (BIT381). All students, resources and data are fictional or linked only; nothing is sent to a server.</footer>
+</body>
+</html>
